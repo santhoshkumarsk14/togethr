@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187517419159",
+    "project_id": "together-22b1c",
+    "storage_bucket": "together-22b1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187517419159:android:d1480fda221da1d247f3d2",
+        "android_client_info": {
+          "package_name": "com.simplify.together"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOPAPK46tqFeDpZzAvqRBzSYLOK22NOnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
